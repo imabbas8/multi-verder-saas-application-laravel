@@ -1,0 +1,52 @@
+/node_modules
+/public/build
+/public/hot
+/public/storage
+
+/vendor
+
+.env
+.env.backup
+.env.production
+.env.local
+
+/storage/*.key
+/storage/logs
+/storage/framework/cache
+/storage/framework/sessions
+/storage/framework/views
+
+/.phpunit.cache
+.phpunit.result.cache
+
+Homestead.yaml
+Homestead.json
+auth.json
+
+npm-debug.log
+yarn-error.log
+
+/.idea
+/.vscode
+/.fleet
+/.nova
+/.zed
+
+.DS_Store
+
+# Laravel Sail
+/.docker
+/docker-compose.override.yml
+
+# Vite / Mix
+vite.config.js.timestamp-*
+mix-manifest.json
+
+# Testing
+.phpunit.cache
+
+# Backup files
+*.sql
+*.zip
+*.tar
+*.gz
